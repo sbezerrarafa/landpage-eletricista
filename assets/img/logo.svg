@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="88" viewBox="0 0 420 88" role="img" aria-label="Cristiano Eletricista">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7d64a"/>
+      <stop offset="1" stop-color="#e6be2e"/>
+    </linearGradient>
+  </defs>
+  <!-- Ícone -->
+  <g transform="translate(10,10)">
+    <circle cx="30" cy="34" r="30" fill="url(#g)"/>
+    <!-- Raio -->
+    <path d="M30 12 L20 34 h10 l-6 22 L44 36 H34 L42 12 Z" fill="#0f1116"/>
+  </g>
+  <!-- Texto -->
+  <g font-family="Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial" font-weight="800" fill="#111319">
+    <text x="88" y="38" font-size="30" letter-spacing="0.2px">Cristiano</text>
+    <text x="88" y="70" font-size="24" fill="#3a404c" font-weight="700" letter-spacing="0.6px">ELETRICISTA</text>
+  </g>
+</svg>
